@@ -1,0 +1,10 @@
+{
+  "dataset": {
+    "id": "dhikr",
+    "version": "0.11.0-1",
+    "lastVerified": "2026-12-14",
+    "source": "Athkar API (athkar.thkee.com) - candidate source, beta",
+    "status": "No entries verified in this release. Only entries marked published, with checked references, may be added. The API could not be called from the build environment, so nothing was imported."
+  },
+  "entries": []
+}

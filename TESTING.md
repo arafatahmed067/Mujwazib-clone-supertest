@@ -1,0 +1,69 @@
+## 0.14.0
+
+## 0.15.0
+- `node --test tests/*.test.mjs`: 166 tests (29 new in `tests/dhikr.test.mjs`: import completeness, text unchanged, IDs, search, completion, local-day rules, validation, backup round trip, wiring).
+- `python tests/dhikr-browser.py`: 31 checks in Chromium (library, search, completion, midnight rollover with a fake clock, favourites, Bangla, Tasbih, backup, 320 to 1280 px layout, offline, no API calls).
+- `OLD_APP=<0.14.1 folder> python tests/upgrade-0.15-browser.py`: data created in 0.14.1 survives, and 0.14.1 still reads the new record.
+- Known, unrelated: `quran-browser.py` and two `mini-nav-browser.py` checks already fail on 0.14.1 (a player overlaps the pointer target); the Quran CDN lookup 404s on a local server.
+
+- `node --test tests/*.test.mjs`: 149 pass.
+- `python tests/release-0.14-browser.py`: 59 of 59 pass at 1280, 390 and 320 px. YouTube is simulated (`tests/yt_mock.py`), so this proves MUWAZIB's behaviour, not real YouTube playback.
+- `OLD_APP=<0.13.0> python tests/upgrade-0.14-browser.py`: 8 of 8 pass (all stored records identical after the update).
+- Older browser suites updated for the new behaviour (five Knowledge cards, Read section, new star, Activities). `smoke.py` and the accessibility scan need `axe-core` at `/tmp/ax` and were not run here; its console check reports the same Quran CDN lookup failure as 0.13.0 in this offline sandbox.
+- Not run: physical phones, Firefox, Safari, screen reader, real YouTube playback.
+
+# Testing
+`node --test tests/*.test.mjs` (backup, module isolation) and `python tests/smoke.py` (headless Chromium, local server).
+
+## 0.6.1 results
+Logic tests: 13 passed.
+
+| Browser test (headless Chromium) | Result |
+|---|---|
+| Manifest and icons | PASS |
+| Theme switching and persistence | PASS |
+| Language switching | PASS |
+| Navigation and skip link | PASS |
+| Backup export, import, undo | PASS |
+| Failed write keeps old setting | PASS |
+| Two tabs stay in step | PASS |
+| Keyboard activation | PASS |
+| Install button flow (simulated event) | PASS |
+| Ask to keep data | PASS |
+| Blocked storage warning | PASS |
+| axe scan: 3 themes, 2 languages, 4 pages | PASS |
+| Offline reload and use | PASS |
+| No sideways overflow, 7 widths | PASS |
+| Salah: offline save, Qada, palette, export, contrast | PASS |
+| Upgrade from 0.5.0 database keeps settings | PASS |
+| Quick taps are all saved; restore defaults | PASS |
+| Theme mirror matches saved theme | PASS |
+| Service worker update keeps data | PASS |
+| Console errors | PASS |
+| Installed PWA on a phone | NOT TESTED |
+| Screen reader, Firefox, Safari | NOT TESTED |
+| Storage quota full, import interrupted by closing the app | NOT TESTED |
+
+## 0.7.0 results
+- `node --test tests/*.test.mjs`: 28 passed (13 existing, 15 new Quran tests).
+- `python tests/quran-browser.py`: 14 of 14 passed. Uses generated tones on a local CORS and Range server, not real reciter audio.
+- `python tests/smoke.py`: 19 of 20 passed. The one failure is `label-content-name-mismatch` on a Salah calendar cell, which the 0.6.1 build also reports (pre-existing, not changed). axe-core must be installed in /tmp/ax (`npm install axe-core@4`).
+- `OLD_APP=/path/to/0.6.1 python tests/upgrade-browser.py`: 5 of 5 passed.
+- Not run: real phone, Firefox, Safari, screen reader, real Cloudflare audio.
+
+## 0.9.0 results
+31 unit tests pass. Browser run with a simulated CDN at 360px: reciter search and switch, Surah search, download, offline playback and seek, offline reciter list, Salah/Settings/Home render, no page errors. Not tested: real CDN, live Vercel rewrites, streaming seek, real devices.
+
+
+## 0.12.0: floating mini player and Knowledge navigation
+- `node --test tests/*.test.mjs` includes `mini.test.mjs` (position parsing, bounds, safe areas, navigation bar, resize, Surah boundaries) and `knowledge-nav.test.mjs` (address parsing).
+- `python tests/mini-nav-browser.py` (playwright + chromium, audio CDN simulated) covers: audio kept across every section, one audio element, Hide/restore, mouse and touch (DevTools emulation) drag, click after drag, position persistence and invalid saved values, viewport and navigation clearance, resize, Previous/Next/boundaries, Play/Pause sync, Media Session handlers, Stop (keeps downloads), keyboard move, Bangla labels, and the Knowledge Back/Forward/refresh/direct-link/duplicate-entry/state-kept cases.
+- `tests/smoke.py` needs axe-core: `mkdir /tmp/ax && cd /tmp/ax && npm i axe-core`.
+- Not covered: a physical Android device and its system back gesture (history.back() is used as the equivalent).
+
+## 0.13.0 results
+- `node --test tests/*.test.mjs`: 101 pass.
+- `python tests/release-0.13-browser.py`: 11 of 11 pass. Covers Hadith read/unread and re-marking, persistence across reload, Unread/Read tabs, five-read goal message, Next unread and Back, deed filters, My Worship, Tutorials empty state and back, hero without pattern and with reduced motion, restore button drag with its own position and audio kept, no console errors.
+- `python tests/knowledge-browser.py`: 13 of 13. `python tests/mini-nav-browser.py`: 30 of 30. `python tests/tasbih-browser.py`: 13 of 13.
+- `python tests/smoke.py`: 19 of 21. The two failures also occur on 0.12.0 (verified by running the original build): label-content-name-mismatch on a Salah calendar cell, and one external request that cannot resolve offline.
+- Not run: physical Android phone, Firefox, Safari, screen reader, real YouTube playback (no tutorial links were supplied).
