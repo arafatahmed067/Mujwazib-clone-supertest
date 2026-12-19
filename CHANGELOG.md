@@ -1,0 +1,204 @@
+## 0.17.0
+- Added optional **Clay** visual style (`data-style="clay"`) in a separate lazy-loaded stylesheet (`css/clay.css`), precached for offline use (`muwazib-shell-0.17.0`).
+- **Glass** remains the default; `css/clay.css` is not fetched when Glass is active and `css/app.css` is untouched.
+- Added Visual style selector (Glass / Clay) and optional Breathing orb toggle (two-dot stretch switch, off by default) in Settings; persisted in IndexedDB with `localStorage` mirrors and included safely in backups (old backups restore to Glass).
+- Added `tests/clay.test.mjs` and `tests/clay-browser.py`.
+
+## 0.16.1
+- Daily Dhikr: supports the curated 154-entry JSON schema, `dh-*` IDs, all 22 categories, category-driven daily occasions, source links and scholar-specific grades.
+- Daily Dhikr: repetition counts and explanatory notes are retained; null counts are not converted into a fixed target.
+- Existing saved favourites and daily history are retained. IDs migrate only when Arabic text and reference match uniquely; unmatched IDs are not deleted or guessed.
+- Rebuilt the legacy DeenOne import from its bundled source: 421/421 entries, restoring the exact source/category counts used by the tests.
+- Bumped the app and offline cache to 0.16.1.
+
+## 0.16.0
+- Quran: new READ mode next to LISTEN. Reads all 114 Surahs with Arabic and Bangla (Muhiuddin Khan) per Ayah, cached per Surah on device.
+- Reading data is validated before display. See docs/QURAN_READING.md for source, licence and limits.
+- Version bumped to 0.16.0 (config, service worker cache, tests).
+
+## 0.15.0 - Daily Dhikr
+Adds the complete Daily Dhikr library to Knowledge (`#knowledge/dhikr`). No IndexedDB migration and no new store or key: everything the user does is kept in optional fields of the existing `knowledge` record, so backup, restore and undo already cover it (checked by tests/upgrade-0.15-browser.py).
+
+### Added
+- **The whole DeenOne dataset, bundled**: 421 of 421 source records, 18 categories, imported by `scripts/build-dhikr.mjs` into `data/deenone-duas.json`. Nothing is dropped; nothing is invented. The untouched source is kept in `data/source/`, with a full import report in `docs/DHIKR_IMPORT_REPORT.md`.
+- **Dashboard**: today's progress, four daily occasions (morning and evening, upon waking, before sleep, after salah; each is a real chapter of the source), the three dhikr and worship categories, and the 15 categories of duas for other situations, kept clearly separate from daily dhikr.
+- **Complete library**: browse all 421, by category, by chapter, by original ID; search in Bangla, English and Arabic (vowel marks optional), tags, references and IDs; Done / Not done / Favourites filters; rows load 60 at a time.
+- **Entry page**: Arabic first (bundled Amiri font, RTL, adjustable size), Bangla pronunciation, Bangla meaning, English (shown by default in the English interface, behind a button in Bangla), the source reference exactly as given, and a clear note that MUWAZIB has not verified it.
+- **Completion**: tick any entry as done for today. Each day is stored separately, so yesterday's tick never carries over, history is kept, and lifetime totals are shown. Local calendar days only; the screen redraws at midnight.
+- **Favourites** and Arabic size, both remembered and included in backups.
+- **Start counting**: opens the existing Tasbih on that entry (a custom Dhikr with a fixed ID, so it is reused) with a Back to Dhikr link. No repetition count is passed, because the source has no such field.
+- Liquid Glass checkbox, glass lists and progress bars using the existing tokens, with no per-row blur.
+
+### Changed
+- `services/knowledge.js` validates and de-duplicates the three new optional fields (`dhikrLog`, `dhikrFav`, `dhikrPrefs`). The record version stays 2, so 0.14.x reads a 0.15.0 record and ignores the extras.
+- `modules/tasbih.js` gains one export (`tasbihStart`) and an optional back link; counting is unchanged.
+- The Knowledge home card for Daily Dhikr shows the real entry count instead of "Not yet verified".
+- Service-worker cache `muwazib-shell-0.15.0` precaches the new module, service, dataset and Arabic font.
+- Found and recorded: the repository README names `hisnul_muslim_all_duas.json`, which returns 404; the real file is `deenone_all_duas.json`.
+
+
+# Changelog
+
+## 0.14.1
+- Removed all YouTube Data API v3 requests, API-key configuration and build-time key injection.
+- Activities now reads manually maintained Quran/Salah playlist metadata from local JavaScript configuration.
+- Kept the existing official YouTube IFrame Player and MUWAZIB player controls, playlist navigation, last-video resume, and older individual tutorial-video catalogue.
+- Added `PLAYLISTS_GUIDE.md` for adding videos and playlists manually.
+- Bumped the service-worker cache and app version.
+
+Learning playlists, Hadith organisation, favourites, motion, Good Deeds text and the home calendar. No IndexedDB migration: every store and record is unchanged (checked by tests/upgrade-0.14-browser.py).
+
+## Added
+- **Playlists in MUWAZIB's own player** (Activities). Add a YouTube link to `js/playlists/quran-playlists.js` or `salah-playlists.js`; video titles, optional durations and order are maintained locally without the YouTube Data API. Custom controls on the official IFrame Player: play/pause, seek, time, volume, mute, speed, fullscreen, previous/next, auto-next. Desktop two-column and mobile vertical layouts, offline and error states, quota handling. Setup guide: `YOUTUBE_PLAYLIST_SETUP.md`. Key file: `js/playlists/youtube-config.js`; optional `scripts/set-youtube-key.mjs` for Vercel.
+- **Hadith Read section**: the main list shows unread Hadith only; read Hadith are in a separate Read section with its own search and Mark as unread.
+- **Motion system**: shared duration and easing tokens (CSS and `js/services/motion.js`), staggered card entrance, direction-aware screen transitions, animated expand/collapse, reduced-motion support.
+- **Good Deeds**: **See source** button; the deed page separates "MUWAZIB explanation" from the supporting Hadith.
+
+## Changed
+- **Video Tutorial removed as a separate area.** Activities is the single learning destination. `#tutorials` links redirect to `#activities`. Videos configured in `tutorial-videos.js` still appear, as "Individual videos".
+- **Favourite star** is one component for Hadith, Good Deeds and 99 Names. Cause of the old overlap: a pressed star matched the generic `button[aria-pressed=true]` style (dark text on a dark card plus a glow shadow). The star now has its own reserved space and fills in place.
+- **All 22 Good Deed explanations rewritten** in English and Bangla and checked against their Hadith. `deed-excellence` retitled "Do everything with kindness and care" (the Hadith says kindness / ihsan). Dataset metadata now states 22 deeds and that the text is editorial.
+- **Home calendar**: six weekday-aligned weeks, square cells, weekday header, month markers, legend, today ringed, future days dimmed. Same prayer records and colours.
+- Progress bars animate with transform instead of width. The looping hero animation was removed.
+- The Hadith All / Unread / Read tabs were replaced by the unread list plus the Read section. Streaks, daily goal and counts are unchanged.
+
+## Removed
+- `js/modules/tutorials.js` and its translation keys (the area was merged into Activities).
+
+## Not verified
+- Real YouTube playback: the sandbox cannot reach YouTube, so tests use a simulated Data API and IFrame player (`tests/yt_mock.py`). Try it once with your key and a real playlist.
+- Physical phones, Firefox, Safari (including iPhone fullscreen, which uses a full-window fallback), screen readers.
+
+## Tests
+- `node --test tests/*.test.mjs`: 149 pass (new: youtube-url, youtube-api and cache, media-format, motion, activities navigation, deeds data, Read split, offline file list, translation keys).
+- `python tests/release-0.14-browser.py`: 59 of 59 pass (simulated YouTube).
+- `OLD_APP=<0.13.0 folder> python tests/upgrade-0.14-browser.py`: 8 of 8 pass.
+- Earlier browser suites updated for the new behaviour, not weakened.
+
+# 0.13.0 (cache muwazib-shell-0.13.0)
+Worship, knowledge and user-experience upgrade. No existing feature removed; no IndexedDB migration.
+
+## Added
+- **Hadith reading**: Mark as read / Mark as unread on every Hadith; Unread, Read and All tabs; progress card (read, unread, completion percentage, today's count). Reading state persists locally and is included in backups.
+- **Daily Hadith goal and streak**: goal of 5 unique Hadith per local day; current and longest streak; seven-day view. Encouraging messages in English and Bangla. No invented quotations.
+- **Beneficial deeds**: 19 new deeds, each tied to an existing Authentic Hadith (22 in total). Deed list filters: All, Pending, Done, Favourites. Completing a deed is separate from reading its Hadith.
+- **My Worship dashboard** (new area, nav label Worship): today's Salah with streak, Quran listening (last Surah, resume), Tasbih count, Hadith progress and next unread, deeds done and pending. Every figure is read from the existing module or service; the page keeps no separate records. Quran figures are listening only.
+- **Tutorials** (new area): Salah tutorials and Quran learning, with categories, a privacy-enhanced YouTube player (no autoplay), previous and next navigation, and empty states. Videos are configured in `js/playlists/tutorial-videos.js`, which ships empty.
+- **Restore button** for the hidden Quran player is draggable (mouse, touch, arrow keys). It has its own saved position (`muwazib-chip-v1`), stays inside the viewport and clear of the navigation bar, and dragging it never pauses audio.
+
+## Changed
+- Home hero: the repeating star pattern is removed. Soft light, a single crescent ornament and a gentle float (disabled by reduced motion). Same content and all three themes.
+- Knowledge: back header stays visible while scrolling on phones (safe-area aware).
+- Knowledge record moves to version 2 (adds Hadith reading and daily counts). Version 1 records are upgraded on read; no migration step is needed.
+- Hadith validation: the reference limit rose from 200 to 2000 characters. HadeethEnc's long multi-line references had caused 117 valid Hadith to be hidden. All 436 Hadith now show.
+- The "God" check applies only to MUWAZIB-written text (deeds, names). HadeethEnc's published wording is kept verbatim and is not checked.
+- All new strings in English and Bangla.
+
+## Fixed
+- Restore button no longer slides in from the top-left corner on first display.
+
+## Tests
+- `node --test tests/*.test.mjs`: 101 pass (was 78; new: hadith progress and streaks, migration, tutorials, deed links).
+- `python tests/release-0.13-browser.py`: 11 of 11 pass (new).
+- `python tests/knowledge-browser.py`: 13 of 13 pass (counts updated to 436 Hadith and 22 deeds).
+- `python tests/mini-nav-browser.py`: 30 of 30 pass.
+- `python tests/tasbih-browser.py`: 13 of 13 pass.
+- `python tests/smoke.py`: 19 of 21. The two failures (Salah calendar label mismatch; one external request) also occur on 0.12.0 and are unchanged.
+
+## Known limitations
+- Bangla deed explanations and tutorial titles are editorial and not reviewed by a scholar.
+- Quran reading progress is not tracked; the dashboard shows listening only.
+- Not tested on a physical Android phone (touch emulation only). Screen reader and Firefox/Safari not tested.
+- YouTube links must be pasted in manually; no video is invented.
+
+# 0.5.0
+
+## 0.12.0 (cache muwazib-shell-0.12.0)
+Version note: 0.11.1 shipped with `VERSION='0.11.0'` in js/config.js (only the changelog and cache name said 0.11.1). 0.12.0 sets both to the same number.
+- Quran floating mini player (replaces the fixed bottom bar). Draggable by its grip or title (mouse, touch, and arrow keys on the grip), kept inside the screen, safe areas and clear of the navigation bar, position remembered (localStorage `muwazib-mini-v1`, stored as fractions so it survives resizing; bad values fall back to the bottom-right corner).
+- Controls: Previous Surah, Play/Pause, Next Surah, Hide, Stop. Shows Surah, reciter, progress and time. Previous/Next reuse the existing `go()`; no wrap at Surah 1 or 114.
+- Hide, Pause and Stop are separate. Hide only hides the card; audio is untouched and a round restore button appears. Stop (new `stop()` in js/quran/player.js) saves the position, unloads the audio and ends the session; downloads, reciter and settings are kept.
+- The mini player appears once playback has been started in the current visit (it no longer appears just because a saved position exists). Audio is never paused by changing section, including Home.
+- Media Session: same engine as before; now also reports playing, paused and none.
+- Knowledge navigation: the address is now the source of truth (`#knowledge`, `#knowledge/hadith`, `#knowledge/hadith/<id>`, `#knowledge/deeds/<id>`, `#knowledge/names`, `#knowledge/dhikr`). Browser Back/Forward, the Android back gesture and the in-app Back button walk the same history. Detail returns to its list, a subpage to Knowledge, Knowledge to the previous section. Refresh and direct links keep the screen. A deed's Hadith link returns to that deed. Search text, Deed filter, reader language and scroll position are kept. Same address never adds a second history entry. Unknown addresses fall back to the landing page.
+- app.js: only the first address segment selects the screen; moves inside Knowledge repaint only the Knowledge panel. A short screen-change animation now lives in app.js (was inside the Quran module); reduced motion is respected.
+- Look: refreshed colours for Emerald, Ivory and Olive (same names), star pattern on the Home hero, depth and hover/press feedback, smoother transitions, Knowledge card alignment fixed, toast animation. The axe colour-contrast scan now passes for all three themes in both languages (it reported contrast failures on 0.11.1).
+- New files: js/quran/mini.js, js/quran/mini-pos.js, tests/mini.test.mjs, tests/knowledge-nav.test.mjs, tests/mini-nav-browser.py.
+- Behaviour change in tests: after a refresh the Knowledge screen stays where it was, so two steps in tests/knowledge-browser.py were adjusted. The appVersion assertion now expects 0.12.0.
+- Not changed: Quran audio engine, downloads, IndexedDB schema, backup format, service-worker strategy, data files, Tasbih, tracker.
+- Known: not tested on a physical Android phone (touch drag verified with Chrome DevTools touch emulation only). Pre-existing, untouched: tests/knowledge.test.mjs and the "three verified hadith" browser check still expect 3 hadith while data/hadith.json holds 123 (one explanation contains the word "God"); smoke.py reports a label-content-name mismatch on Salah day buttons and a network error for an external resource.
+
+## 0.11.1 (Phase 4 revision, cache muwazib-shell-0.11.1-p4)
+- 99 Names of Allah now use the supplied file, data/99-names-of-allah.json, copied unchanged (SHA-256 pinned in tests). Shown as cards: number, Arabic, English and Bangla pronunciation, English and Bangla meaning, favourites and a favourites-only filter. The old asma-ul-husna.json is removed.
+- Hadith: new build script scripts/build-hadith.mjs pulls records from the HadeethEnc API (Arabic, English and Bangla under the same ID; only Arabic grade صحيح). It merges into data/hadith.json and never removes records. The shipped collection is still the 3 verified records: the API was not reachable from the build environment.
+- Hadith detail shows the Arabic grade, Arabic attribution, full Arabic reference and explanation when the API provides them.
+- Not included: Daily Dhikr data (Athkar API not reachable); new Beneficial Deeds (each needs a real Hadith behind it).
+
+## 0.11.0
+- Islamic Knowledge area (replaces the preview). Hadith reader, beneficial deeds, the 99 Names, and a Dhikr page that is honestly empty until verified.
+- Content: 3 verified Sahih hadith (HadeethEnc, Arabic, English and Bangla, grade and source shown), 3 beneficial deeds, 99 names with sources. Full sources, gaps and scholarly notes: docs/ISLAMIC_CONTENT_SOURCES.md.
+- Not included: Bangla meanings for the 99 Names (not verified); verse references; the Athkar API Dhikr (not reachable from the build).
+- Data lives in data/*.json and is validated at load. Invalid entries are dropped, and hadith are accepted only with grade Authentic.
+- User records (favourites, completed deeds) are stored under the existing settings store as 'knowledge'. No database migration.
+- Backup: optional `knowledge` field in backup version 3. Older backups import unchanged and leave knowledge records alone.
+- No other behaviour changed. Existing tests are unchanged; new tests were added.
+
+## 0.10.3
+- Tasbih button: press and release now use one pressed class that is removed on every path that ends a press (release, pointer cancel, lost capture, window blur, page hidden). Previously the pressed look relied on CSS `:active` and hover stuck on touch screens.
+- Pressed state moves 4px with a short eased transition instead of an 8px jump. Hover styling applies only on devices that support hover.
+- Counting stays on `click` only, so cancelled presses never count and a tap is never counted twice. Event listeners are added once.
+- Cycle completion shows a brief halo ring that removes itself after about 0.9s. Reduced motion shows no animation; the text change still marks the completed cycle.
+- Vibration base pulse 32ms to 50ms. One pulse per counted tap; cycle uses two pulses; target uses one longer pattern once.
+- Corrected the five built-in English Dhikr meanings (see TASBIH notes in README). Bangla text and custom meanings unchanged. No data migration.
+- Tests: built-in meaning regression tests, interaction tests in `tests/tasbih-browser.py`. Fixed the service-worker update smoke test, which searched for an old cache name and so never ran.
+- Not verified on a physical Android phone.
+
+## 0.10.2
+- Tasbih: raised circular button with cycle ring, ripple on each saved count, selection and settings sheets.
+- Vibration pulse 32ms (`PULSE` in js/services/tasbih.js). The web API sets duration only, not motor strength.
+
+## 0.10.1
+- Removed the mini-games. Rebuilt Tasbih with five built-in Dhikr, cycles, sessions and vibration setting.
+- Backup version 3 includes Tasbih. Added empty Quran and Salah playlist sections.
+
+## 0.10.0
+- Added a first Tasbih (Dhikr area).
+
+# 0.2.0
+
+# 0.4.0
+- Tabs stay in step, blocked-storage warning, manifest id and shortcut, more tests.
+
+# 0.3.0
+- New logo and icons, date-led Home, module registry, storage and offline status, appVersion in backups, full documentation.
+- New design, mobile navigation, heading font, undo import.
+- Fixes listed in TESTING.md.
+
+# 0.1.0
+- First foundation build.
+
+## Phase 2 (0.6.0)
+0.6.0: Salah tracker, Qada, calendar, streaks, backup format 2, shorter Home header.
+
+## 0.6.1
+Fixed: quick taps on settings were dropped; green flash before the saved theme; days without records were treated as missed; outstanding list cut at 20; backups accepted records without timestamps. Added: mark a day as missed, restore appearance, update banner, redesigned Home and Salah.
+
+## 0.7.0
+Added: Quran module with all 114 Surahs, search, Continue Listening, one-reciter player, saved position, per-Surah downloads (stored apart from the app cache and out of backups), offline playback of downloads, audio setup in one config block. Database migration 3 (stores `quran`, `audio`). Quran in main navigation.
+Unchanged: Phase 2 tracker rules, backup format 2, themes, languages.
+
+## 0.8.0
+- Audio from the Islamic Network CDN full-Surah manifest (replaces AUDIO_BASE_URL); reciter selection, new player and mini-player, repeat, autoplay, Media Session.
+- Downloads keyed by edition:surah. No schema change; older downloads are kept.
+
+## 0.8.1
+- Fixed the reciter list failing to load: added a same-origin fallback (vercel.json rewrites) for the manifest and for downloads when a direct browser fetch is refused.
+- Separate network, server and data errors; 90 s timeout and one retry; tolerant JSON parsing.
+- Only complete 114-Surah reciters are listed; an unavailable saved reciter falls back to the default.
+
+## 0.8.2
+- Proxy fallback now also runs on non-OK CDN responses, never after a cancel, uses root-relative /cdn/ URLs and logs which endpoint failed.
+- Added scripts/check-live.mjs to verify a deployment. The live 404 is a deployment setting, not fixed by code alone.
+
+## 0.9.0
+- Searchable reciter sheet, forgiving Surah search with clear button, glass surfaces, page transitions, offline banner, storage estimate.
