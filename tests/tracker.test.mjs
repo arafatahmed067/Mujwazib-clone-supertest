@@ -1,0 +1,14 @@
+import test from'node:test';import assert from'node:assert';import{PRAYERS,apply,summarize,addDays,isDate,validRecord}from'../js/services/tracker.js';
+const now=new Date(2026,11,31),day=(d,n=5)=>PRAYERS.slice(0,n).map(p=>apply(null,d,p,'on_time',now));
+test('A full day',()=>{const s=summarize(day('2026-12-10'),'2026-12-10');assert.equal(s.level('2026-12-10'),5);assert.equal(s.current,1)});
+test('B C D H missed, then Qada',()=>{const r=[...day('2026-12-09'),...day('2026-12-10',4),...day('2026-12-11')];let s=summarize(r,'2026-12-12');
+ assert.equal(s.outstanding.length,0);assert.equal(s.unrecorded,1);r.push(apply(null,'2026-12-10','isha','missed',now));s=summarize(r,'2026-12-12');assert.equal(s.outstanding.length,1);assert.equal(s.current,1);
+ s=summarize([...r.slice(0,-1),apply(r.at(-1),'2026-12-10','isha','qada',now)],'2026-12-12');assert.equal(s.current,3);assert.equal(s.longest,3);assert.equal(s.level('2026-12-12'),0);assert.equal(s.outstanding.length,0)});
+test('E F gaps and correction',()=>{const r=[...day('2026-12-01'),...day('2026-12-03')];assert.equal(summarize(r,'2026-12-04').unrecorded,5);
+ r[5]=apply(r[5],'2026-12-03','fajr','pending',now);const s=summarize(r,'2026-12-04');assert.equal(s.current,0);assert.equal(s.total,9)});
+test('G today incomplete keeps streak',()=>assert.equal(summarize([...day('2026-12-09'),...day('2026-12-10',1)],'2026-12-10').current,1));
+test('dates',()=>{assert.equal(addDays('2028-02-28',1),'2028-02-29');assert.equal(addDays('2026-12-31',1),'2027-01-01');assert.equal(addDays('2026-03-08',1),'2026-03-09');assert.ok(!isDate('2026-02-29'));assert.throws(()=>apply(null,'2027-01-01','fajr','on_time',now))});
+test('missing history is never called missed; long lists are complete',()=>{const one=apply(null,'2026-12-01','fajr','on_time',now),s=summarize([one],'2026-12-13');assert.equal(s.outstanding.length,0);assert.equal(s.percent,100);
+ const many=[];for(let i=0;i<60;i++)many.push(apply(null,addDays('2026-09-01',i),'asr','missed',now));assert.equal(summarize(many,'2026-12-13').outstanding.length,60)});
+test('contradictory records are rejected',()=>{const q=apply(null,'2026-12-01','fajr','qada',now),m=apply(null,'2026-12-01','asr','missed',now);assert.ok(validRecord(q)&&validRecord(m));
+ for(const bad of[{...q,fulfilledAt:null},{...q,qadaPerformedAt:null},{...q,createdAt:null},{...q,fulfillmentType:'on_time'},{...m,fulfilledAt:q.fulfilledAt}])assert.ok(!validRecord(bad))});
