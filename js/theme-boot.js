@@ -1,0 +1,1 @@
+try{const r=document.documentElement,t=localStorage.getItem('muwazib-theme'),s=localStorage.getItem('muwazib-style'),c=localStorage.getItem('muwazib-calm');if(t)r.dataset.theme=t;if(s==='clay'){r.dataset.style='clay';const l=document.createElement('link');l.id='clay-css';l.rel='stylesheet';l.href='css/clay.css';document.head.appendChild(l)}if(c==='1')r.dataset.calm='on'}catch{}
