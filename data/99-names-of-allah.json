@@ -1,0 +1,1204 @@
+{
+  "title": "The 99 Names of Allah (Asma ul Husna)",
+  "language": [
+    "ar",
+    "en",
+    "bn"
+  ],
+  "note": "A curated 99-entry list for display. Traditional enumerations differ; Al-Ahad is included as a Qur'anic name, and transliterations/short meanings are interpretive aids rather than exhaustive definitions.",
+  "sources": [
+    "https://github.com/samadtalukder/99-Names-Of-Allah",
+    "https://github.com/KabDeveloper/99-Names-Of-Allah",
+    "https://en.wikipedia.org/wiki/Names_of_God_in_Islam"
+  ],
+  "names": [
+    {
+      "number": 1,
+      "arabic": "الرَّحْمَٰنُ",
+      "pronunciation": {
+        "english": "Ar-Rahman",
+        "bangla": "আর-রহমান"
+      },
+      "meaning": {
+        "english": "The Most Gracious",
+        "bangla": "পরম করুণাময়"
+      }
+    },
+    {
+      "number": 2,
+      "arabic": "الرَّحِيمُ",
+      "pronunciation": {
+        "english": "Ar-Rahim",
+        "bangla": "আর-রহীম"
+      },
+      "meaning": {
+        "english": "The Most Merciful",
+        "bangla": "অতি দয়ালু"
+      }
+    },
+    {
+      "number": 3,
+      "arabic": "الْمَلِكُ",
+      "pronunciation": {
+        "english": "Al-Malik",
+        "bangla": "আল-মালিক"
+      },
+      "meaning": {
+        "english": "The King, The Sovereign",
+        "bangla": "সর্বময় অধিপতি"
+      }
+    },
+    {
+      "number": 4,
+      "arabic": "الْقُدُّوسُ",
+      "pronunciation": {
+        "english": "Al-Quddus",
+        "bangla": "আল-কুদ্দুস"
+      },
+      "meaning": {
+        "english": "The Most Holy, The Most Pure",
+        "bangla": "অতি পবিত্র, সকল ত্রুটি থেকে মুক্ত"
+      }
+    },
+    {
+      "number": 5,
+      "arabic": "السَّلَامُ",
+      "pronunciation": {
+        "english": "As-Salam",
+        "bangla": "আস-সালাম"
+      },
+      "meaning": {
+        "english": "The Source of Peace",
+        "bangla": "শান্তি ও নিরাপত্তার উৎস"
+      }
+    },
+    {
+      "number": 6,
+      "arabic": "الْمُؤْمِنُ",
+      "pronunciation": {
+        "english": "Al-Mu'min",
+        "bangla": "আল-মু’মিন"
+      },
+      "meaning": {
+        "english": "The Giver of Security",
+        "bangla": "নিরাপত্তা ও আশ্রয়দাতা"
+      }
+    },
+    {
+      "number": 7,
+      "arabic": "الْمُهَيْمِنُ",
+      "pronunciation": {
+        "english": "Al-Muhaymin",
+        "bangla": "আল-মুহাইমিন"
+      },
+      "meaning": {
+        "english": "The Guardian, The Overseer",
+        "bangla": "মহান রক্ষক ও তত্ত্বাবধায়ক"
+      }
+    },
+    {
+      "number": 8,
+      "arabic": "الْعَزِيزُ",
+      "pronunciation": {
+        "english": "Al-Aziz",
+        "bangla": "আল-আযীয"
+      },
+      "meaning": {
+        "english": "The Almighty, The Invincible",
+        "bangla": "মহাপরাক্রমশালী, অপ্রতিরোধ্য"
+      }
+    },
+    {
+      "number": 9,
+      "arabic": "الْجَبَّارُ",
+      "pronunciation": {
+        "english": "Al-Jabbar",
+        "bangla": "আল-জাব্বার"
+      },
+      "meaning": {
+        "english": "The Compeller, The Restorer",
+        "bangla": "মহাপ্রতাপশালী, সংশোধনকারী"
+      }
+    },
+    {
+      "number": 10,
+      "arabic": "الْمُتَكَبِّرُ",
+      "pronunciation": {
+        "english": "Al-Mutakabbir",
+        "bangla": "আল-মুতাকাব্বির"
+      },
+      "meaning": {
+        "english": "The Supreme, The Supremely Great",
+        "bangla": "সর্বোচ্চ মহিমা ও গৌরবের অধিকারী"
+      }
+    },
+    {
+      "number": 11,
+      "arabic": "الْخَالِقُ",
+      "pronunciation": {
+        "english": "Al-Khaliq",
+        "bangla": "আল-খালিক"
+      },
+      "meaning": {
+        "english": "The Creator",
+        "bangla": "সৃষ্টিকর্তা"
+      }
+    },
+    {
+      "number": 12,
+      "arabic": "الْبَارِئُ",
+      "pronunciation": {
+        "english": "Al-Bari",
+        "bangla": "আল-বারি"
+      },
+      "meaning": {
+        "english": "The Originator",
+        "bangla": "নিখুঁতভাবে সৃষ্টিকারী"
+      }
+    },
+    {
+      "number": 13,
+      "arabic": "الْمُصَوِّرُ",
+      "pronunciation": {
+        "english": "Al-Musawwir",
+        "bangla": "আল-মুসাওয়ির"
+      },
+      "meaning": {
+        "english": "The Fashioner of Forms",
+        "bangla": "আকৃতি ও অবয়বদানকারী"
+      }
+    },
+    {
+      "number": 14,
+      "arabic": "الْغَفَّارُ",
+      "pronunciation": {
+        "english": "Al-Ghaffar",
+        "bangla": "আল-গাফফার"
+      },
+      "meaning": {
+        "english": "The Oft-Forgiving",
+        "bangla": "বারবার ক্ষমাকারী"
+      }
+    },
+    {
+      "number": 15,
+      "arabic": "الْقَهَّارُ",
+      "pronunciation": {
+        "english": "Al-Qahhar",
+        "bangla": "আল-কাহহার"
+      },
+      "meaning": {
+        "english": "The All-Subduing",
+        "bangla": "সর্বজয়ী, সবকিছুর ওপর কর্তৃত্বশীল"
+      }
+    },
+    {
+      "number": 16,
+      "arabic": "الْوَهَّابُ",
+      "pronunciation": {
+        "english": "Al-Wahhab",
+        "bangla": "আল-ওয়াহহাব"
+      },
+      "meaning": {
+        "english": "The Supreme Bestower",
+        "bangla": "মহাদাতা"
+      }
+    },
+    {
+      "number": 17,
+      "arabic": "الرَّزَّاقُ",
+      "pronunciation": {
+        "english": "Ar-Razzaq",
+        "bangla": "আর-রাজ্জাক"
+      },
+      "meaning": {
+        "english": "The Provider",
+        "bangla": "রিজিকদাতা"
+      }
+    },
+    {
+      "number": 18,
+      "arabic": "الْفَتَّاحُ",
+      "pronunciation": {
+        "english": "Al-Fattah",
+        "bangla": "আল-ফাত্তাহ"
+      },
+      "meaning": {
+        "english": "The Opener, The Judge",
+        "bangla": "উন্মুক্তকারী, ফয়সালাকারী"
+      }
+    },
+    {
+      "number": 19,
+      "arabic": "الْعَلِيمُ",
+      "pronunciation": {
+        "english": "Al-Alim",
+        "bangla": "আল-আলীম"
+      },
+      "meaning": {
+        "english": "The All-Knowing",
+        "bangla": "সর্বজ্ঞ"
+      }
+    },
+    {
+      "number": 20,
+      "arabic": "الْقَابِضُ",
+      "pronunciation": {
+        "english": "Al-Qabid",
+        "bangla": "আল-কাবিদ"
+      },
+      "meaning": {
+        "english": "The Withholder",
+        "bangla": "সংকোচনকারী, রুদ্ধকারী"
+      }
+    },
+    {
+      "number": 21,
+      "arabic": "الْبَاسِطُ",
+      "pronunciation": {
+        "english": "Al-Basit",
+        "bangla": "আল-বাসিত"
+      },
+      "meaning": {
+        "english": "The Expander",
+        "bangla": "প্রশস্তকারী"
+      }
+    },
+    {
+      "number": 22,
+      "arabic": "الْخَافِضُ",
+      "pronunciation": {
+        "english": "Al-Khafid",
+        "bangla": "আল-খাফিদ"
+      },
+      "meaning": {
+        "english": "The Abaser",
+        "bangla": "অবনতকারী"
+      }
+    },
+    {
+      "number": 23,
+      "arabic": "الرَّافِعُ",
+      "pronunciation": {
+        "english": "Ar-Rafi",
+        "bangla": "আর-রাফি"
+      },
+      "meaning": {
+        "english": "The Exalter",
+        "bangla": "সমুন্নতকারী"
+      }
+    },
+    {
+      "number": 24,
+      "arabic": "الْمُعِزُّ",
+      "pronunciation": {
+        "english": "Al-Mu'izz",
+        "bangla": "আল-মু’ইয্য"
+      },
+      "meaning": {
+        "english": "The Bestower of Honor",
+        "bangla": "সম্মানদাতা"
+      }
+    },
+    {
+      "number": 25,
+      "arabic": "الْمُذِلُّ",
+      "pronunciation": {
+        "english": "Al-Mudhill",
+        "bangla": "আল-মুযিল্ল"
+      },
+      "meaning": {
+        "english": "The Humiliator",
+        "bangla": "অবনতকারী"
+      }
+    },
+    {
+      "number": 26,
+      "arabic": "السَّمِيعُ",
+      "pronunciation": {
+        "english": "As-Sami",
+        "bangla": "আস-সামী"
+      },
+      "meaning": {
+        "english": "The All-Hearing",
+        "bangla": "সর্বশ্রোতা"
+      }
+    },
+    {
+      "number": 27,
+      "arabic": "الْبَصِيرُ",
+      "pronunciation": {
+        "english": "Al-Basir",
+        "bangla": "আল-বাসীর"
+      },
+      "meaning": {
+        "english": "The All-Seeing",
+        "bangla": "সর্বদ্রষ্টা"
+      }
+    },
+    {
+      "number": 28,
+      "arabic": "الْحَكَمُ",
+      "pronunciation": {
+        "english": "Al-Hakam",
+        "bangla": "আল-হাকাম"
+      },
+      "meaning": {
+        "english": "The Judge, The निर्णiter",
+        "bangla": "মীমাংসাকারী, বিচারক"
+      }
+    },
+    {
+      "number": 29,
+      "arabic": "الْعَدْلُ",
+      "pronunciation": {
+        "english": "Al-Adl",
+        "bangla": "আল-আদল"
+      },
+      "meaning": {
+        "english": "The Utterly Just",
+        "bangla": "পরিপূর্ণ ন্যায়বিচারক"
+      }
+    },
+    {
+      "number": 30,
+      "arabic": "اللَّطِيفُ",
+      "pronunciation": {
+        "english": "Al-Latif",
+        "bangla": "আল-লাতীফ"
+      },
+      "meaning": {
+        "english": "The Most Subtle, The Gentle",
+        "bangla": "সুবীক্ষ্মদর্শী, পরম কোমল"
+      }
+    },
+    {
+      "number": 31,
+      "arabic": "الْخَبِيرُ",
+      "pronunciation": {
+        "english": "Al-Khabir",
+        "bangla": "আল-খাবীর"
+      },
+      "meaning": {
+        "english": "The All-Aware",
+        "bangla": "সর্ববিষয়ে অবহিত"
+      }
+    },
+    {
+      "number": 32,
+      "arabic": "الْحَلِيمُ",
+      "pronunciation": {
+        "english": "Al-Halim",
+        "bangla": "আল-হালীম"
+      },
+      "meaning": {
+        "english": "The Most Forbearing",
+        "bangla": "পরম সহনশীল"
+      }
+    },
+    {
+      "number": 33,
+      "arabic": "الْعَظِيمُ",
+      "pronunciation": {
+        "english": "Al-Azim",
+        "bangla": "আল-আযীম"
+      },
+      "meaning": {
+        "english": "The Magnificent, The Supreme",
+        "bangla": "মহামহিমান্বিত"
+      }
+    },
+    {
+      "number": 34,
+      "arabic": "الْغَفُورُ",
+      "pronunciation": {
+        "english": "Al-Ghafur",
+        "bangla": "আল-গফুর"
+      },
+      "meaning": {
+        "english": "The All-Forgiving",
+        "bangla": "অতি ক্ষমাশীল"
+      }
+    },
+    {
+      "number": 35,
+      "arabic": "الشَّكُورُ",
+      "pronunciation": {
+        "english": "Ash-Shakur",
+        "bangla": "আশ-শাকুর"
+      },
+      "meaning": {
+        "english": "The Most Appreciative",
+        "bangla": "অল্প আমলেরও অধিক প্রতিদানদাতা"
+      }
+    },
+    {
+      "number": 36,
+      "arabic": "الْعَلِيُّ",
+      "pronunciation": {
+        "english": "Al-Ali",
+        "bangla": "আল-আলী"
+      },
+      "meaning": {
+        "english": "The Most High",
+        "bangla": "সর্বোচ্চ মর্যাদার অধিকারী"
+      }
+    },
+    {
+      "number": 37,
+      "arabic": "الْكَبِيرُ",
+      "pronunciation": {
+        "english": "Al-Kabir",
+        "bangla": "আল-কাবীর"
+      },
+      "meaning": {
+        "english": "The Most Great",
+        "bangla": "সুমহান"
+      }
+    },
+    {
+      "number": 38,
+      "arabic": "الْحَفِيظُ",
+      "pronunciation": {
+        "english": "Al-Hafiz",
+        "bangla": "আল-হাফীয"
+      },
+      "meaning": {
+        "english": "The Preserver",
+        "bangla": "সংরক্ষণকারী"
+      }
+    },
+    {
+      "number": 39,
+      "arabic": "الْمُقِيتُ",
+      "pronunciation": {
+        "english": "Al-Muqit",
+        "bangla": "আল-মুকীত"
+      },
+      "meaning": {
+        "english": "The Sustainer",
+        "bangla": "জীবনোপকরণদাতা"
+      }
+    },
+    {
+      "number": 40,
+      "arabic": "الْحَسِيبُ",
+      "pronunciation": {
+        "english": "Al-Hasib",
+        "bangla": "আল-হাসীব"
+      },
+      "meaning": {
+        "english": "The Reckoner, The Sufficient",
+        "bangla": "হিসাবগ্রহণকারী, যথেষ্ট"
+      }
+    },
+    {
+      "number": 41,
+      "arabic": "الْجَلِيلُ",
+      "pronunciation": {
+        "english": "Al-Jalil",
+        "bangla": "আল-জালীল"
+      },
+      "meaning": {
+        "english": "The Majestic",
+        "bangla": "মহিমান্বিত"
+      }
+    },
+    {
+      "number": 42,
+      "arabic": "الْكَرِيمُ",
+      "pronunciation": {
+        "english": "Al-Karim",
+        "bangla": "আল-কারীম"
+      },
+      "meaning": {
+        "english": "The Most Generous",
+        "bangla": "পরম উদার"
+      }
+    },
+    {
+      "number": 43,
+      "arabic": "الرَّقِيبُ",
+      "pronunciation": {
+        "english": "Ar-Raqib",
+        "bangla": "আর-রাকীব"
+      },
+      "meaning": {
+        "english": "The Watchful",
+        "bangla": "সর্বক্ষণ পর্যবেক্ষণকারী"
+      }
+    },
+    {
+      "number": 44,
+      "arabic": "الْمُجِيبُ",
+      "pronunciation": {
+        "english": "Al-Mujib",
+        "bangla": "আল-মুজীব"
+      },
+      "meaning": {
+        "english": "The Responsive One",
+        "bangla": "দোয়া কবুলকারী"
+      }
+    },
+    {
+      "number": 45,
+      "arabic": "الْوَاسِعُ",
+      "pronunciation": {
+        "english": "Al-Wasi",
+        "bangla": "আল-ওয়াসি"
+      },
+      "meaning": {
+        "english": "The All-Encompassing",
+        "bangla": "সর্বব্যাপী, অসীম"
+      }
+    },
+    {
+      "number": 46,
+      "arabic": "الْحَكِيمُ",
+      "pronunciation": {
+        "english": "Al-Hakim",
+        "bangla": "আল-হাকীম"
+      },
+      "meaning": {
+        "english": "The All-Wise",
+        "bangla": "প্রজ্ঞাময়"
+      }
+    },
+    {
+      "number": 47,
+      "arabic": "الْوَدُودُ",
+      "pronunciation": {
+        "english": "Al-Wadud",
+        "bangla": "আল-ওয়াদূদ"
+      },
+      "meaning": {
+        "english": "The Most Loving",
+        "bangla": "পরম স্নেহময়"
+      }
+    },
+    {
+      "number": 48,
+      "arabic": "الْمَجِيدُ",
+      "pronunciation": {
+        "english": "Al-Majid",
+        "bangla": "আল-মাজীদ"
+      },
+      "meaning": {
+        "english": "The Most Glorious",
+        "bangla": "অতি গৌরবময়"
+      }
+    },
+    {
+      "number": 49,
+      "arabic": "الْبَاعِثُ",
+      "pronunciation": {
+        "english": "Al-Ba'ith",
+        "bangla": "আল-বাইস"
+      },
+      "meaning": {
+        "english": "The Resurrector",
+        "bangla": "পুনরুত্থানকারী"
+      }
+    },
+    {
+      "number": 50,
+      "arabic": "الشَّهِيدُ",
+      "pronunciation": {
+        "english": "Ash-Shahid",
+        "bangla": "আশ-শাহীদ"
+      },
+      "meaning": {
+        "english": "The Witness",
+        "bangla": "সর্বসাক্ষী"
+      }
+    },
+    {
+      "number": 51,
+      "arabic": "الْحَقُّ",
+      "pronunciation": {
+        "english": "Al-Haqq",
+        "bangla": "আল-হাক্ক"
+      },
+      "meaning": {
+        "english": "The Truth",
+        "bangla": "পরম সত্য"
+      }
+    },
+    {
+      "number": 52,
+      "arabic": "الْوَكِيلُ",
+      "pronunciation": {
+        "english": "Al-Wakil",
+        "bangla": "আল-ওয়াকীল"
+      },
+      "meaning": {
+        "english": "The Trustee, The Disposer of Affairs",
+        "bangla": "কর্মবিধায়ক, ভরসাস্থল"
+      }
+    },
+    {
+      "number": 53,
+      "arabic": "الْقَوِيُّ",
+      "pronunciation": {
+        "english": "Al-Qawiyy",
+        "bangla": "আল-ক্বাওয়ী"
+      },
+      "meaning": {
+        "english": "The Most Strong",
+        "bangla": "মহাশক্তিধর"
+      }
+    },
+    {
+      "number": 54,
+      "arabic": "الْمَتِينُ",
+      "pronunciation": {
+        "english": "Al-Matin",
+        "bangla": "আল-মাতীন"
+      },
+      "meaning": {
+        "english": "The Firm, The Steadfast",
+        "bangla": "সুদৃঢ়"
+      }
+    },
+    {
+      "number": 55,
+      "arabic": "الْوَلِيُّ",
+      "pronunciation": {
+        "english": "Al-Waliyy",
+        "bangla": "আল-ওয়ালিয়্য"
+      },
+      "meaning": {
+        "english": "The Protecting Friend",
+        "bangla": "অভিভাবক ও সাহায্যকারী"
+      }
+    },
+    {
+      "number": 56,
+      "arabic": "الْحَمِيدُ",
+      "pronunciation": {
+        "english": "Al-Hamid",
+        "bangla": "আল-হামীদ"
+      },
+      "meaning": {
+        "english": "The Praiseworthy",
+        "bangla": "সকল প্রশংসার অধিকারী"
+      }
+    },
+    {
+      "number": 57,
+      "arabic": "الْمُحْصِي",
+      "pronunciation": {
+        "english": "Al-Muhsi",
+        "bangla": "আল-মুহসী"
+      },
+      "meaning": {
+        "english": "The Enumerator",
+        "bangla": "সবকিছুর হিসাব সংরক্ষণকারী"
+      }
+    },
+    {
+      "number": 58,
+      "arabic": "الْمُبْدِئُ",
+      "pronunciation": {
+        "english": "Al-Mubdi",
+        "bangla": "আল-মুবদি"
+      },
+      "meaning": {
+        "english": "The Originator",
+        "bangla": "প্রথমবার সৃষ্টিকারী"
+      }
+    },
+    {
+      "number": 59,
+      "arabic": "الْمُعِيدُ",
+      "pronunciation": {
+        "english": "Al-Mu'id",
+        "bangla": "আল-মুঈদ"
+      },
+      "meaning": {
+        "english": "The Restorer",
+        "bangla": "পুনরায় সৃষ্টিকারী"
+      }
+    },
+    {
+      "number": 60,
+      "arabic": "الْمُحْيِي",
+      "pronunciation": {
+        "english": "Al-Muhyi",
+        "bangla": "আল-মুহয়ী"
+      },
+      "meaning": {
+        "english": "The Giver of Life",
+        "bangla": "জীবনদানকারী"
+      }
+    },
+    {
+      "number": 61,
+      "arabic": "الْمُمِيتُ",
+      "pronunciation": {
+        "english": "Al-Mumit",
+        "bangla": "আল-মুমীত"
+      },
+      "meaning": {
+        "english": "The Creator of Death",
+        "bangla": "মৃত্যুদানকারী"
+      }
+    },
+    {
+      "number": 62,
+      "arabic": "الْحَيُّ",
+      "pronunciation": {
+        "english": "Al-Hayy",
+        "bangla": "আল-হাইয়্য"
+      },
+      "meaning": {
+        "english": "The Ever-Living",
+        "bangla": "চিরঞ্জীব"
+      }
+    },
+    {
+      "number": 63,
+      "arabic": "الْأَحَدُ",
+      "pronunciation": {
+        "english": "Al-Ahad",
+        "bangla": "আল-আহাদ"
+      },
+      "meaning": {
+        "english": "The One and Only",
+        "bangla": "একক ও অদ্বিতীয়"
+      }
+    },
+    {
+      "number": 64,
+      "arabic": "الْقَيُّومُ",
+      "pronunciation": {
+        "english": "Al-Qayyum",
+        "bangla": "আল-কাইয়্যূম"
+      },
+      "meaning": {
+        "english": "The Self-Subsisting Sustainer",
+        "bangla": "চিরস্থায়ী, সবকিছুর ধারক"
+      }
+    },
+    {
+      "number": 65,
+      "arabic": "الْوَاجِدُ",
+      "pronunciation": {
+        "english": "Al-Wajid",
+        "bangla": "আল-ওয়াজিদ"
+      },
+      "meaning": {
+        "english": "The Finder, The Perceiver",
+        "bangla": "অভাবমুক্ত, সবকিছুর অধিকারী"
+      }
+    },
+    {
+      "number": 66,
+      "arabic": "الْمَاجِدُ",
+      "pronunciation": {
+        "english": "Al-Majid",
+        "bangla": "আল-মাজিদ"
+      },
+      "meaning": {
+        "english": "The Noble, The Illustrious",
+        "bangla": "মহান মর্যাদাবান"
+      }
+    },
+    {
+      "number": 67,
+      "arabic": "الْوَاحِدُ",
+      "pronunciation": {
+        "english": "Al-Wahid",
+        "bangla": "আল-ওয়াহিদ"
+      },
+      "meaning": {
+        "english": "The One",
+        "bangla": "এক ও অদ্বিতীয়"
+      }
+    },
+    {
+      "number": 68,
+      "arabic": "الصَّمَدُ",
+      "pronunciation": {
+        "english": "As-Samad",
+        "bangla": "আস-সামাদ"
+      },
+      "meaning": {
+        "english": "The Eternal Refuge",
+        "bangla": "অমুখাপেক্ষী, সকলের আশ্রয়স্থল"
+      }
+    },
+    {
+      "number": 69,
+      "arabic": "الْقَادِرُ",
+      "pronunciation": {
+        "english": "Al-Qadir",
+        "bangla": "আল-কাদির"
+      },
+      "meaning": {
+        "english": "The All-Powerful",
+        "bangla": "সর্বক্ষমতাবান"
+      }
+    },
+    {
+      "number": 70,
+      "arabic": "الْمُقْتَدِرُ",
+      "pronunciation": {
+        "english": "Al-Muqtadir",
+        "bangla": "আল-মুকতাদির"
+      },
+      "meaning": {
+        "english": "The Omnipotent",
+        "bangla": "সর্বশক্তির অধিকারী"
+      }
+    },
+    {
+      "number": 71,
+      "arabic": "الْمُقَدِّمُ",
+      "pronunciation": {
+        "english": "Al-Muqaddim",
+        "bangla": "আল-মুকাদ্দিম"
+      },
+      "meaning": {
+        "english": "The Expediter",
+        "bangla": "অগ্রসরকারী"
+      }
+    },
+    {
+      "number": 72,
+      "arabic": "الْمُؤَخِّرُ",
+      "pronunciation": {
+        "english": "Al-Mu'akhkhir",
+        "bangla": "আল-মুআখখির"
+      },
+      "meaning": {
+        "english": "The Delayer",
+        "bangla": "পশ্চাৎকারী"
+      }
+    },
+    {
+      "number": 73,
+      "arabic": "الْأَوَّلُ",
+      "pronunciation": {
+        "english": "Al-Awwal",
+        "bangla": "আল-আউয়াল"
+      },
+      "meaning": {
+        "english": "The First",
+        "bangla": "সর্বপ্রথম"
+      }
+    },
+    {
+      "number": 74,
+      "arabic": "الْآخِرُ",
+      "pronunciation": {
+        "english": "Al-Akhir",
+        "bangla": "আল-আখির"
+      },
+      "meaning": {
+        "english": "The Last",
+        "bangla": "সর্বশেষ"
+      }
+    },
+    {
+      "number": 75,
+      "arabic": "الظَّاهِرُ",
+      "pronunciation": {
+        "english": "Az-Zahir",
+        "bangla": "আয-যাহির"
+      },
+      "meaning": {
+        "english": "The Manifest",
+        "bangla": "প্রকাশ্য"
+      }
+    },
+    {
+      "number": 76,
+      "arabic": "الْبَاطِنُ",
+      "pronunciation": {
+        "english": "Al-Batin",
+        "bangla": "আল-বাতিন"
+      },
+      "meaning": {
+        "english": "The Hidden",
+        "bangla": "অপ্রকাশ্য, অন্তর্নিহিত"
+      }
+    },
+    {
+      "number": 77,
+      "arabic": "الْوَالِي",
+      "pronunciation": {
+        "english": "Al-Wali",
+        "bangla": "আল-ওয়ালী"
+      },
+      "meaning": {
+        "english": "The Governor, The Patron",
+        "bangla": "সর্বময় কর্তৃত্বশীল"
+      }
+    },
+    {
+      "number": 78,
+      "arabic": "الْمُتَعَالِي",
+      "pronunciation": {
+        "english": "Al-Muta'ali",
+        "bangla": "আল-মুতাআলী"
+      },
+      "meaning": {
+        "english": "The Most Exalted",
+        "bangla": "সবার ঊর্ধ্বে, অতি মহান"
+      }
+    },
+    {
+      "number": 79,
+      "arabic": "الْبَرُّ",
+      "pronunciation": {
+        "english": "Al-Barr",
+        "bangla": "আল-বার্র"
+      },
+      "meaning": {
+        "english": "The Source of All Goodness",
+        "bangla": "পরম কল্যাণময়"
+      }
+    },
+    {
+      "number": 80,
+      "arabic": "التَّوَّابُ",
+      "pronunciation": {
+        "english": "At-Tawwab",
+        "bangla": "আত-তাওয়াব"
+      },
+      "meaning": {
+        "english": "The Accepter of Repentance",
+        "bangla": "তওবা কবুলকারী"
+      }
+    },
+    {
+      "number": 81,
+      "arabic": "الْمُنْتَقِمُ",
+      "pronunciation": {
+        "english": "Al-Muntaqim",
+        "bangla": "আল-মুনতাকিম"
+      },
+      "meaning": {
+        "english": "The Avenger",
+        "bangla": "ন্যায়সংগত প্রতিফলদাতা"
+      }
+    },
+    {
+      "number": 82,
+      "arabic": "الْعَفُوُّ",
+      "pronunciation": {
+        "english": "Al-Afuww",
+        "bangla": "আল-আফুউ"
+      },
+      "meaning": {
+        "english": "The Pardoner",
+        "bangla": "মার্জনাকারী"
+      }
+    },
+    {
+      "number": 83,
+      "arabic": "الرَّؤُوفُ",
+      "pronunciation": {
+        "english": "Ar-Ra'uf",
+        "bangla": "আর-রাউফ"
+      },
+      "meaning": {
+        "english": "The Most Kind",
+        "bangla": "অতি স্নেহশীল"
+      }
+    },
+    {
+      "number": 84,
+      "arabic": "مَالِكُ الْمُلْكِ",
+      "pronunciation": {
+        "english": "Malik-ul-Mulk",
+        "bangla": "মালিকুল-মুলক"
+      },
+      "meaning": {
+        "english": "Master of the Kingdom",
+        "bangla": "সমগ্র জগতের সার্বভৌম মালিক"
+      }
+    },
+    {
+      "number": 85,
+      "arabic": "ذُو الْجَلَالِ وَالْإِكْرَامِ",
+      "pronunciation": {
+        "english": "Dhul-Jalali wal-Ikram",
+        "bangla": "যুল-জালালি ওয়াল-ইকরাম"
+      },
+      "meaning": {
+        "english": "Lord of Majesty and Bounty",
+        "bangla": "মহিমা ও সম্মানের অধিকারী"
+      }
+    },
+    {
+      "number": 86,
+      "arabic": "الْمُقْسِطُ",
+      "pronunciation": {
+        "english": "Al-Muqsit",
+        "bangla": "আল-মুকসিত"
+      },
+      "meaning": {
+        "english": "The Equitable",
+        "bangla": "ন্যায়বিচার প্রতিষ্ঠাকারী"
+      }
+    },
+    {
+      "number": 87,
+      "arabic": "الْجَامِعُ",
+      "pronunciation": {
+        "english": "Al-Jami",
+        "bangla": "আল-জামি"
+      },
+      "meaning": {
+        "english": "The Gatherer",
+        "bangla": "একত্রকারী"
+      }
+    },
+    {
+      "number": 88,
+      "arabic": "الْغَنِيُّ",
+      "pronunciation": {
+        "english": "Al-Ghaniyy",
+        "bangla": "আল-গনিয়্য"
+      },
+      "meaning": {
+        "english": "The Self-Sufficient",
+        "bangla": "অমুখাপেক্ষী, অভাবমুক্ত"
+      }
+    },
+    {
+      "number": 89,
+      "arabic": "الْمُغْنِي",
+      "pronunciation": {
+        "english": "Al-Mughni",
+        "bangla": "আল-মুগনী"
+      },
+      "meaning": {
+        "english": "The Enricher",
+        "bangla": "অভাবমোচনকারী"
+      }
+    },
+    {
+      "number": 90,
+      "arabic": "الْمَانِعُ",
+      "pronunciation": {
+        "english": "Al-Mani",
+        "bangla": "আল-মানি"
+      },
+      "meaning": {
+        "english": "The Preventer",
+        "bangla": "নিবারণকারী"
+      }
+    },
+    {
+      "number": 91,
+      "arabic": "الضَّارُّ",
+      "pronunciation": {
+        "english": "Ad-Darr",
+        "bangla": "আদ-দার্র"
+      },
+      "meaning": {
+        "english": "The Distresser",
+        "bangla": "কষ্ট ও ক্ষতি ঘটতে দেওয়ার ক্ষমতাধর"
+      }
+    },
+    {
+      "number": 92,
+      "arabic": "النَّافِعُ",
+      "pronunciation": {
+        "english": "An-Nafi",
+        "bangla": "আন-নাফি"
+      },
+      "meaning": {
+        "english": "The Benefactor",
+        "bangla": "উপকারকারী"
+      }
+    },
+    {
+      "number": 93,
+      "arabic": "النُّورُ",
+      "pronunciation": {
+        "english": "An-Nur",
+        "bangla": "আন-নূর"
+      },
+      "meaning": {
+        "english": "The Light",
+        "bangla": "আলো"
+      }
+    },
+    {
+      "number": 94,
+      "arabic": "الْهَادِي",
+      "pronunciation": {
+        "english": "Al-Hadi",
+        "bangla": "আল-হাদী"
+      },
+      "meaning": {
+        "english": "The Guide",
+        "bangla": "পথপ্রদর্শক"
+      }
+    },
+    {
+      "number": 95,
+      "arabic": "الْبَدِيعُ",
+      "pronunciation": {
+        "english": "Al-Badi",
+        "bangla": "আল-বাদী"
+      },
+      "meaning": {
+        "english": "The Incomparable Originator",
+        "bangla": "অতুলনীয় সৃষ্টিকর্তা"
+      }
+    },
+    {
+      "number": 96,
+      "arabic": "الْبَاقِي",
+      "pronunciation": {
+        "english": "Al-Baqi",
+        "bangla": "আল-বাকী"
+      },
+      "meaning": {
+        "english": "The Everlasting",
+        "bangla": "চিরস্থায়ী"
+      }
+    },
+    {
+      "number": 97,
+      "arabic": "الْوَارِثُ",
+      "pronunciation": {
+        "english": "Al-Warith",
+        "bangla": "আল-ওয়ারিস"
+      },
+      "meaning": {
+        "english": "The Inheritor",
+        "bangla": "সবকিছুর চূড়ান্ত অধিকারী"
+      }
+    },
+    {
+      "number": 98,
+      "arabic": "الرَّشِيدُ",
+      "pronunciation": {
+        "english": "Ar-Rashid",
+        "bangla": "আর-রাশীদ"
+      },
+      "meaning": {
+        "english": "The Guide to the Right Path",
+        "bangla": "সঠিক পথপ্রদর্শক"
+      }
+    },
+    {
+      "number": 99,
+      "arabic": "الصَّبُورُ",
+      "pronunciation": {
+        "english": "As-Sabur",
+        "bangla": "আস-সবূর"
+      },
+      "meaning": {
+        "english": "The Most Patient",
+        "bangla": "অসীম ধৈর্যশীল"
+      }
+    }
+  ]
+}
