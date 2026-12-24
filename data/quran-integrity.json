@@ -1,8 +1,0 @@
-{
-  "_status": "placeholder",
-  "_note": "No hashes are invented here. Run `node scripts/build-quran-integrity.mjs` with internet access to populate real SHA-256 digests for all 114 surahs of quran-json@3.1.2.",
-  "provider": "quran-json",
-  "version": "3.1.2",
-  "algorithm": "SHA-256",
-  "hashes": {}
-}
