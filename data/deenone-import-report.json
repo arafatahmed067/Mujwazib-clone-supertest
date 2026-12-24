@@ -1,0 +1,417 @@
+{
+ "generatedFor": "MUWAZIB 0.15.0",
+ "dataset": {
+  "id": "deenone-duas",
+  "version": "0.15.0-1",
+  "source": "DeenOne Dua API (github.com/riadmonir/dua-api), deenone_all_duas.json",
+  "sourceUrl": "https://raw.githubusercontent.com/riadmonir/dua-api/main/deenone_all_duas.json",
+  "retrieved": "2026-12-18",
+  "sourceSha256": "cbfebb552889b439833b6ca21a09e267b9a73cb1a15ed8a5b081cf824810abf7",
+  "license": "MIT, as stated in the source repository README",
+  "declaredTotal": 421,
+  "status": "Imported unchanged from the source. MUWAZIB has not independently verified or graded these texts or references; they are shown exactly as the source supplies them."
+ },
+ "counts": {
+  "declaredTotal": 421,
+  "recordsInSource": 421,
+  "imported": 421,
+  "notImported": 0,
+  "categories": 18,
+  "distinctChapters": 219,
+  "entriesInSeveralCategories": 107,
+  "sourceChapterBlank": 202,
+  "chapterTakenFromPreviousRecord": 202,
+  "globalIdMin": 1,
+  "globalIdMax": 422,
+  "sourceIdDiffersFromGlobalId": 404
+ },
+ "problems": {
+  "duplicateGlobalIds": [],
+  "duplicateSourceIds": [],
+  "globalIdGapsInRange": [
+   346
+  ],
+  "malformed": [],
+  "categoryCountMismatch": []
+ },
+ "missingFields": {
+  "arabic": [
+   72,
+   107,
+   111,
+   135,
+   140,
+   180,
+   194,
+   214,
+   215,
+   218,
+   230,
+   249
+  ],
+  "bangla": [
+   72,
+   384,
+   107,
+   385,
+   111,
+   135,
+   140,
+   417,
+   418,
+   180,
+   214,
+   215,
+   218,
+   230,
+   248,
+   249,
+   416,
+   413
+  ],
+  "transliteration": [
+   1,
+   349,
+   340,
+   341,
+   375,
+   376,
+   377,
+   379,
+   381,
+   378,
+   72,
+   384,
+   107,
+   385,
+   111,
+   355,
+   135,
+   140,
+   417,
+   418,
+   180,
+   194,
+   214,
+   215,
+   218,
+   220,
+   230,
+   248,
+   249,
+   391,
+   392,
+   416,
+   413
+  ],
+  "english": [],
+  "reference": [
+   5,
+   11,
+   20,
+   21,
+   23,
+   28,
+   29,
+   59,
+   63,
+   64,
+   66,
+   67,
+   68,
+   382,
+   71,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   87,
+   88,
+   96,
+   97,
+   98,
+   103,
+   104,
+   112,
+   115,
+   129,
+   137,
+   138,
+   173,
+   174,
+   183,
+   192,
+   199,
+   202,
+   209,
+   212,
+   213,
+   225,
+   227,
+   229,
+   231,
+   244,
+   246,
+   249,
+   250,
+   253,
+   258,
+   266,
+   273,
+   276,
+   284,
+   288,
+   290,
+   299,
+   304,
+   305,
+   309,
+   316,
+   414,
+   333,
+   335
+  ],
+  "category": [],
+  "title": [],
+  "chapter": 202,
+  "tags": 253
+ },
+ "notes": {
+  "englishFieldHoldsNoEnglish": [
+   5,
+   72,
+   384,
+   107,
+   385,
+   111,
+   135,
+   140,
+   417,
+   418,
+   180,
+   214,
+   215,
+   218,
+   230,
+   248,
+   249,
+   416,
+   413
+  ],
+  "arabicWithoutAnyTashkeel": [
+   418,
+   248,
+   416,
+   413
+  ],
+  "byteOrderMarkRemovedFromArabic": [
+   67,
+   374,
+   74,
+   96,
+   386,
+   412
+  ],
+  "groupsOfEntriesSharingIdenticalArabic": 15,
+  "sharedArabicGroups": [
+   [
+    10,
+    13,
+    205
+   ],
+   [
+    16,
+    191
+   ],
+   [
+    31,
+    39
+   ],
+   [
+    44,
+    113
+   ],
+   [
+    67,
+    74,
+    96,
+    412
+   ],
+   [
+    374,
+    386
+   ],
+   [
+    89,
+    237
+   ],
+   [
+    94,
+    211
+   ],
+   [
+    117,
+    132
+   ],
+   [
+    120,
+    337
+   ],
+   [
+    133,
+    136,
+    188,
+    217
+   ],
+   [
+    146,
+    233,
+    329
+   ],
+   [
+    418,
+    416,
+    413
+   ],
+   [
+    223,
+    228
+   ],
+   [
+    242,
+    332
+   ]
+  ]
+ },
+ "categories": [
+  {
+   "id": 1,
+   "name": "ঘুম ও জাগ্রত",
+   "nameEn": "Sleep & Waking Up",
+   "declared": 26,
+   "imported": 26
+  },
+  {
+   "id": 2,
+   "name": "সকাল - সন্ধ্যা",
+   "nameEn": "Morning & Evening",
+   "declared": 51,
+   "imported": 51
+  },
+  {
+   "id": 8,
+   "name": "সালাত ও যিক্‌র",
+   "nameEn": "Salah & Dhikr",
+   "declared": 102,
+   "imported": 102
+  },
+  {
+   "id": 15,
+   "name": "আশ্রয় ও হেফাজত",
+   "nameEn": "Protection & Refuge",
+   "declared": 94,
+   "imported": 94
+  },
+  {
+   "id": 17,
+   "name": "কুরআনের দোয়া",
+   "nameEn": "Quranic Duas",
+   "declared": 77,
+   "imported": 77
+  },
+  {
+   "id": 14,
+   "name": "অসুস্থতা ও মৃত্যু",
+   "nameEn": "Illness & Death",
+   "declared": 36,
+   "imported": 36
+  },
+  {
+   "id": 4,
+   "name": "সামাজিক শিষ্টাচার",
+   "nameEn": "Social & Etiquette",
+   "declared": 27,
+   "imported": 27
+  },
+  {
+   "id": 13,
+   "name": "শুকরিয়া ও তওবা",
+   "nameEn": "Gratitude & Repentance",
+   "declared": 27,
+   "imported": 27
+  },
+  {
+   "id": 10,
+   "name": "সম্পত্তি ও রিজিক",
+   "nameEn": "Wealth & Sustenance",
+   "declared": 16,
+   "imported": 16
+  },
+  {
+   "id": 11,
+   "name": "সফর ও ভ্রমণ",
+   "nameEn": "Travel & Journey",
+   "declared": 14,
+   "imported": 14
+  },
+  {
+   "id": 3,
+   "name": "পিতামাতা ও পরিবার",
+   "nameEn": "Parents & Family",
+   "declared": 12,
+   "imported": 12
+  },
+  {
+   "id": 12,
+   "name": "প্রকৃতি ও আবহাওয়া",
+   "nameEn": "Nature & Weather",
+   "declared": 11,
+   "imported": 11
+  },
+  {
+   "id": 5,
+   "name": "রমাদান ও সিয়াম",
+   "nameEn": "Ramadan & Fasting",
+   "declared": 10,
+   "imported": 10
+  },
+  {
+   "id": 6,
+   "name": "হজ্জ ও উমরা",
+   "nameEn": "Hajj & Umrah",
+   "declared": 8,
+   "imported": 8
+  },
+  {
+   "id": 18,
+   "name": "রুকইয়াহ ও ঝাড়ফুঁক",
+   "nameEn": "Ruqyah",
+   "declared": 8,
+   "imported": 8
+  },
+  {
+   "id": 9,
+   "name": "খাদ্য ও পানীয়",
+   "nameEn": "Food & Drink",
+   "declared": 7,
+   "imported": 7
+  },
+  {
+   "id": 7,
+   "name": "পবিত্রতা ও অজু",
+   "nameEn": "Purification & Wudu",
+   "declared": 6,
+   "imported": 6
+  },
+  {
+   "id": 19,
+   "name": "পোশাক পরিধান",
+   "nameEn": "Clothes & Dressing",
+   "declared": 5,
+   "imported": 5
+  }
+ ]
+}

@@ -1,0 +1,638 @@
+/* ==========================================================================
+   MUWAZIB 0.27.0 — Phase 2 Salah Screen Redesign Stylesheet
+   Strictly scoped to .salah-v2 so no other screen changes.
+   - Mobile-first 360–430px, zero horizontal scrolling
+   - Type scale: title ~24px, section 16px, body 14–15px, small 12–13px, Arabic >=26px
+   - Spacing steps: 4 / 8 / 12 / 16px
+   - Touch targets >=44px high
+   - Single surface level per section (no nested card-inside-card-inside-card)
+   - Fits day bar, 1-line summary, and all 5 prayers cleanly on 390×780
+   ========================================================================== */
+
+#main:has(.salah-v2) {
+  padding-top: 8px;
+  padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+.salah-v2 {
+  width: 100%;
+  max-width: 680px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  overflow-x: clip;
+}
+
+.salah-v2 .sl-title {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* ===== 1. Compact Day Bar ===== */
+.salah-v2 .sl-daybar {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 4px;
+  margin: 0;
+}
+
+.salah-v2 .sl-daybar button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: 14px;
+  border-radius: 10px;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.salah-v2 .sl-daybar input[type="date"] {
+  min-height: 44px;
+  min-width: 0;
+  flex: 1 1 auto;
+  padding: 0 8px;
+  font-size: 14px;
+  border-radius: 10px;
+}
+
+/* ===== 2. Single-line Summary ===== */
+.salah-v2 .sl-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: var(--hero);
+  color: var(--hero-text);
+  border: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.salah-v2 .sl-sum-date {
+  font-size: 14px;
+  font-weight: 600;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.salah-v2 .sl-sum-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.salah-v2 .sl-sum-right strong {
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--hero-accent);
+}
+
+.salah-v2 .sl-summary .sl-sum-right .strokes {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  height: 18px !important;
+  margin: 0 !important;
+}
+
+.salah-v2 .sl-summary .sl-sum-right .strokes i {
+  width: 6px !important;
+  height: 18px !important;
+  border-radius: 3px !important;
+}
+
+/* ===== 3. Five Prayer Rows (1-tap marking + today-only Amal chip) ===== */
+.salah-v2 .sl-prayers {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.salah-v2 .sl-prayers li {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  padding: 8px 12px;
+  border-left: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+
+.salah-v2 .sl-prayers li:last-child {
+  border-bottom: 0;
+}
+
+.salah-v2 .sl-prayers li.ok {
+  background: color-mix(in srgb, var(--accent) 11%, transparent);
+}
+
+.salah-v2 .sl-row-main {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.salah-v2 .sl-prayers .mk {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  font-size: 13px;
+  margin: 0;
+}
+
+.salah-v2 .sl-prayers .nm {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.salah-v2 .sl-prayers .nm b {
+  font-size: 15px;
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.salah-v2 .sl-prayers .nm small {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.2;
+}
+
+.salah-v2 .sl-prayers .acts {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin: 0;
+}
+
+.salah-v2 .sl-prayers .acts button {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 8px;
+  font-size: 13px;
+  border-radius: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Today-only Amal Chip (touch target >= 44px tall) */
+.salah-v2 .as-chip {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--accent) 42%, var(--line));
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.salah-v2 .as-chip.is-prog {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, var(--surface));
+}
+
+.salah-v2 .as-chip.is-done {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on);
+}
+
+.salah-v2 .as-chip.is-open {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.salah-v2 .sl-rest-wrap {
+  margin: 0;
+}
+
+.salah-v2 .sl-rest-wrap button {
+  min-height: 44px;
+  width: 100%;
+  font-size: 14px;
+}
+
+/* Compact desktop refinement while preserving mobile-first order */
+@media (min-width: 560px) {
+  .salah-v2 .sl-prayers li {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .salah-v2 .sl-row-main {
+    flex: 1 1 auto;
+  }
+  .salah-v2 .sl-prayers .acts {
+    width: auto;
+    flex: 0 0 auto;
+  }
+  .salah-v2 .sl-prayers .acts button {
+    flex: 0 0 auto;
+    padding: 0 12px;
+  }
+}
+
+/* ===== 4. Active Amal Panel (flattened to single surface level) ===== */
+.salah-v2 #after-salah.as-section {
+  margin-top: 4px;
+  padding: 12px;
+  border-radius: 14px;
+  gap: 12px;
+}
+
+.salah-v2 #after-salah[hidden] {
+  display: none;
+}
+
+.salah-v2 .as-panel {
+  border-top: 0;
+  padding-top: 0;
+  gap: 12px;
+}
+
+.salah-v2 .as-panel-head h3 {
+  font-size: 16px;
+}
+
+.salah-v2 .as-panel-meta {
+  font-size: 13px;
+}
+
+.salah-v2 .as-item-active {
+  padding: 12px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.salah-v2 .as-item-active h3 {
+  font-size: 16px;
+}
+
+.salah-v2 .as-arabic {
+  font-size: max(26px, clamp(26px, 6vw, 32px));
+  line-height: 2;
+  padding: 12px;
+  border: 0;
+  background: color-mix(in srgb, var(--bg) 55%, transparent);
+}
+
+.salah-v2 .as-pron,
+.salah-v2 .as-mean,
+.salah-v2 .as-virtues-body p {
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.salah-v2 .as-virtues {
+  padding: 8px 12px;
+  border: 0;
+  border-inline-start: 3px solid color-mix(in srgb, var(--accent) 55%, var(--line));
+  border-radius: 0;
+  background: transparent;
+}
+
+.salah-v2 .as-item-pending,
+.salah-v2 .as-done-group,
+.salah-v2 .as-hist-box {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding: 4px 0 0;
+}
+
+/* ===== 5. Four Collapsed Accordion Sections ===== */
+.salah-v2 .sl-accordions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.salah-v2 .sl-acc {
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.salah-v2 .sl-acc-head {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: start;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.salah-v2 .sl-acc-head:hover {
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+}
+
+.salah-v2 .sl-acc-head:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.salah-v2 .sl-acc-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+  min-width: 0;
+}
+
+.salah-v2 .sl-acc-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.salah-v2 .sl-acc-meta {
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+.salah-v2 .sl-acc-chev {
+  font-size: 14px;
+  color: var(--muted);
+  transition: transform 180ms ease;
+}
+
+.salah-v2 .sl-acc.is-open .sl-acc-chev {
+  transform: rotate(180deg);
+}
+
+.salah-v2 .sl-acc-body {
+  padding: 12px 16px 16px;
+  border-top: 1px solid var(--line);
+}
+
+.salah-v2 .sl-acc-body[hidden] {
+  display: none;
+}
+
+.salah-v2 .sl-small {
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Calendar inside accordion */
+.salah-v2 .month {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.salah-v2 .month h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.salah-v2 .month button {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.salah-v2 .cal {
+  margin: 8px 0;
+  gap: 4px;
+}
+
+.salah-v2 .cal em {
+  font-size: 12px;
+}
+
+.salah-v2 .pals {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.salah-v2 .pals button {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* ===== 6. Streaks & Report (grouped, flat surface) ===== */
+.salah-v2 .sl-report {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.salah-v2 .sl-rep-sub {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.salah-v2 .sl-stats-grid {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.salah-v2 .sl-stats-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.salah-v2 .sl-stats-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.salah-v2 .sl-stat {
+  padding: 8px 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+  min-width: 0;
+}
+
+.salah-v2 .sl-stat dt {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.3;
+  margin: 0 0 4px;
+}
+
+.salah-v2 .sl-stat dd {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+
+.salah-v2 .sl-stat.is-big dd {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.salah-v2 .sl-rate-note {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* ===== 7. Missed Prayers inside accordion ===== */
+.salah-v2 #owed details {
+  border-bottom: 1px solid var(--line);
+  padding: 4px 0;
+}
+
+.salah-v2 #owed details:last-child {
+  border-bottom: 0;
+}
+
+.salah-v2 #owed summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.salah-v2 #owed .owed li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+.salah-v2 #owed .owed button {
+  min-height: 44px;
+  font-size: 13px;
+}
+
+/* ===== 8. Amal History inside accordion ===== */
+.salah-v2 .sl-ah-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.salah-v2 .sl-ah-row {
+  padding: 8px 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+}
+
+.salah-v2 .sl-ah-row:last-child {
+  border-bottom: 0;
+}
+
+.salah-v2 .sl-ah-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 36px;
+}
+
+.salah-v2 .sl-ah-head b {
+  font-size: 15px;
+}
+
+.salah-v2 .sl-ah-cnt {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.salah-v2 .sl-ah-row .as-hist-list {
+  margin-top: 8px;
+}
+
+.salah-v2 .sl-ah-row .as-hist-list li {
+  background: transparent;
+  border: 0;
+  padding: 4px 0;
+  font-size: 13px;
+}
+
+/* ===== Clay style harmonization ===== */
+html[data-style="clay"] .salah-v2 .sl-acc {
+  box-shadow: var(--c-raised-sm, 0 8px 18px -12px var(--shadow));
+}
+
+html[data-style="clay"] .salah-v2 .sl-summary {
+  box-shadow: var(--c-raised-sm, 0 8px 18px -12px var(--shadow));
+}
+
+html[data-style="clay"] .salah-v2 .as-item-active {
+  box-shadow: none;
+}
+
+/* ===== Reduced Motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  .salah-v2 .sl-acc-chev {
+    transition: none;
+  }
+}
+
+/* ===== Very narrow 360px safety ===== */
+@media (max-width: 375px) {
+  .salah-v2 .sl-prayers .acts {
+    gap: 4px;
+  }
+  .salah-v2 .sl-prayers .acts button {
+    font-size: 12px;
+    padding: 0 4px;
+  }
+  .salah-v2 .as-chip {
+    padding: 0 8px;
+  }
+  .salah-v2 .sl-stats-3 {
+    gap: 4px;
+  }
+  .salah-v2 .sl-stat.is-big dd {
+    font-size: 20px;
+  }
+}

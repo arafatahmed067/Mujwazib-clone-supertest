@@ -1,0 +1,305 @@
+/* ==========================================================================
+   MUWAZIB 0.23.0 — "30 Minutes for the Akhirah"
+   Adaptive Glass/Clay styles using existing theme/palette CSS variables.
+   No edits to global nav CSS or css/app.css.
+   ========================================================================== */
+.ak-root {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 780px;
+  margin: 0 auto;
+}
+.ak-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .75rem;
+}
+.ak-head h1,
+.ak-head p {
+  margin: 0;
+}
+.ak-head p {
+  margin-top: .25rem;
+  max-width: 58ch;
+}
+.ak-card {
+  padding: 1.1rem 1.2rem;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: .85rem;
+}
+.ak-card h2,
+.ak-card h3,
+.ak-card p {
+  margin: 0;
+}
+.ak-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.ak-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: .15rem .65rem;
+  border-radius: 999px;
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--raised);
+  border: 1px solid var(--line);
+}
+.ak-badge.is-done {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.ak-notice {
+  padding: .65rem .85rem;
+  border-radius: 12px;
+  border: 1px solid var(--accent);
+  background: var(--raised);
+}
+.ak-form {
+  display: flex;
+  flex-direction: column;
+  gap: .85rem;
+}
+.ak-field {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+}
+.ak-field span {
+  font-weight: 600;
+  font-size: .92rem;
+}
+.ak-field input,
+.ak-field select {
+  min-height: 44px;
+  padding: .45rem .7rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  box-sizing: border-box;
+  width: 100%;
+}
+.ak-field input:focus-visible,
+.ak-field select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.ak-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .7rem;
+}
+.ak-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.ak-acts .rd-btn,
+.ak-part-act .rd-btn,
+.ak-head .rd-btn,
+.ak-home-card .rd-btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.ak-parts {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+.ak-part {
+  padding: .9rem 1rem;
+  border-radius: 14px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+}
+.ak-part.is-done {
+  border-color: var(--accent);
+}
+.ak-part-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.ak-part-top h3 {
+  font-size: 1rem;
+}
+.ak-part-top p {
+  font-size: .88rem;
+  margin-top: .15rem;
+}
+.ak-progress-row {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+}
+.ak-bar {
+  flex: 1;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--raised);
+  overflow: hidden;
+}
+.ak-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+.ak-ratio {
+  font-size: .9rem;
+  white-space: nowrap;
+}
+.ak-week-summary {
+  font-size: .95rem;
+}
+.ak-dots {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: .45rem;
+}
+.ak-dot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .3rem;
+}
+.ak-dot-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--muted);
+  font-weight: 700;
+}
+.ak-dot.is-done .ak-dot-circle {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+}
+.ak-dot.is-today .ak-dot-circle {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.ak-dot.is-before .ak-dot-circle {
+  opacity: .5;
+}
+.ak-dot small {
+  font-size: .78rem;
+  color: var(--muted);
+}
+.ak-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: .65rem;
+}
+.ak-stat {
+  padding: .75rem .9rem;
+  border-radius: 14px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+}
+.ak-stat b {
+  font-size: 1.35rem;
+}
+.ak-stat span {
+  font-size: .84rem;
+  color: var(--muted);
+}
+.ak-hist-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+}
+.ak-hist-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .55rem .75rem;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  font-size: .88rem;
+}
+.ak-hist-row.is-successful {
+  border-color: var(--accent);
+}
+.ak-hist-row.is-ignored {
+  opacity: .65;
+}
+.ak-hist-right {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+}
+.ak-home-card {
+  margin-top: .85rem;
+  padding: .85rem 1rem;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+}
+.ak-home-body {
+  display: flex;
+  flex-direction: column;
+  gap: .15rem;
+}
+.ak-how p {
+  line-height: 1.6;
+}
+@media (max-width: 560px) {
+  .ak-grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .ak-card {
+    padding: .9rem .95rem;
+  }
+  .ak-dot-circle {
+    width: 34px;
+    height: 34px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ak-bar i,
+  .ak-dot-circle {
+    transition: none;
+    animation: none;
+  }
+}
