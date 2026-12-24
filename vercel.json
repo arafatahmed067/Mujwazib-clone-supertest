@@ -1,0 +1,4 @@
+{"rewrites":[
+ {"source":"/cdn/manifest.json","destination":"https://cdn.islamic.network/quran/info/by-surah/info.json"},
+ {"source":"/cdn/audio/:path*","destination":"https://cdn.islamic.network/quran/audio-surah/:path*"}
+]}
